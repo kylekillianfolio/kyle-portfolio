@@ -4,7 +4,7 @@
 
 export const site = {
   name: 'Kyle Killian',
-  title: 'Kyle Killian · Agentic AI · Product Leadership',
+  title: 'Kyle Killian · Senior Product Owner · Agentic AI',
   description:
     "Building AI into manufacturing software, and into how product teams work. I'm a Senior Product Owner at Advantive with 8+ years in B2B SaaS, digital commerce and fintech.",
   linkedin: 'https://www.linkedin.com/in/kylekillianmba',
@@ -20,10 +20,10 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: 'Agentic AI · Product Leadership · B2B SaaS',
+  eyebrow: 'Senior Product Owner · Agentic AI · B2B SaaS',
   headline: 'Building AI into manufacturing software, and into how product teams work.',
   // Trimmed for scanning: the impact strip right below carries the ARR, team and acquisition numbers.
-  bio: "I'm a Senior Product Owner at Advantive with 8+ years in B2B SaaS, digital commerce and fintech. My AI Command Center earned Advantive's August 2026 AI Impact Award. Two months later I replaced it with an 8-agent Claude team.",
+  bio: "I lead AI product at Advantive, with 8+ years across B2B SaaS, digital commerce and fintech. My AI Command Center earned Advantive's August 2026 AI Impact Award. Two months later I replaced it with an 8-agent Claude team.",
   status: 'Based in St. Augustine, FL',
 };
 
@@ -77,7 +77,7 @@ export const work = {
         '<strong>2x throughput</strong> on specs and decisions.',
     },
     {
-      highlight: { value: 'April 2026', label: 'Advantive ONE launched publicly' },
+      highlight: { value: 'Shipped', label: 'AI agents in Advantive ONE, launched April 2026' },
       tabLabel: 'Quality AI',
       title: 'AI for manufacturing quality',
       nutshell:
@@ -175,6 +175,8 @@ export const experience = {
       company: 'Advantive',
       title: 'Senior Product Owner · Team Lead, Product Owners · Product Owner',
       dates: '2023 – Present',
+      impact:
+        'Promoted from Product Owner to team lead of the product owners, then Senior Product Owner. Now own AI for the quality (SPC) products and led product for 3 acquisitions.',
     },
     {
       company: 'Brightway Insurance',

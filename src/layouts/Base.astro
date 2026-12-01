@@ -7,6 +7,8 @@ import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal
 import spaceGroteskLatin from '@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2?url';
 import '../styles/global.css';
 import { site } from '../data/content';
+// Vercel Web Analytics: cookieless page views and referrers, no consent banner needed.
+import Analytics from '@vercel/analytics/astro';
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL('/og-image.png', Astro.site);
@@ -50,5 +52,6 @@ const ogImage = new URL('/og-image.png', Astro.site);
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <slot />
+    <Analytics />
   </body>
 </html>
