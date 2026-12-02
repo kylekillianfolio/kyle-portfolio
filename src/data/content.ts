@@ -176,7 +176,7 @@ export const experience = {
       title: 'Senior Product Owner · Team Lead, Product Owners · Product Owner',
       dates: '2023 – Present',
       impact:
-        'Promoted from Product Owner to team lead of the product owners, then Senior Product Owner. Now own AI for the quality (SPC) products and led product for 3 acquisitions.',
+        'Grew from Product Owner to leading the product owner team. When the company reorganized around general managers, I moved into a senior individual role: I own AI for the quality (SPC) products and still mentor product owners and help with escalations and process fixes. Led product for 3 acquisitions.',
     },
     {
       company: 'Brightway Insurance',
