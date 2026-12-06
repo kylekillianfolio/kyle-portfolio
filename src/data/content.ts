@@ -194,17 +194,17 @@ export const writing = {
     {
       title: 'Two months from current to obsolete',
       blurb: 'My award-winning Command Center, why I retired it, and what carried over to the agent team.',
-      href: 'https://www.linkedin.com/in/kylekillianmba/recent-activity/all/',
+      href: 'https://www.linkedin.com/posts/kylekillianmba_from-dashboard-to-agent-team-ugcPost-7522294084250734592-vcwg/',
     },
     {
       title: 'An agent is only as available as its first dependency',
       blurb: 'What a cloud outage taught me about the single point of failure in agent workflows.',
-      href: 'https://www.linkedin.com/in/kylekillianmba/recent-activity/all/',
+      href: 'https://www.linkedin.com/posts/kylekillianmba_m365-aiagents-productmanagement-share-7527055074297126912-Ts-w/',
     },
     {
       title: 'Why I built a Product Command Center',
       blurb: 'Too many tabs, too much context switching, and the first version of working with AI every day.',
-      href: 'https://www.linkedin.com/in/kylekillianmba/recent-activity/all/',
+      href: 'https://www.linkedin.com/posts/kylekillianmba_honored-to-receive-advantives-ai-impact-share-7496267203978276864-CBOu/',
     },
   ],
 };
