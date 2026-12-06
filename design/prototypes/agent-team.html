@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent team prototype</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.h{font-family:'Space Grotesk',sans-serif;font-weight:600}
+.card{background:#FFFFFF;border:1px solid #E2E6EC;padding:16px 18px}
+.muted{color:#4A5568}
+.pill{font-size:11px;font-weight:600;padding:2px 8px;border:1px solid currentColor;white-space:nowrap}
+.run{color:#067647}.wait{color:#8A5300}.idle{color:#8A94A6}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #EEF1F4;font-size:13px}
+.row:last-child{border-bottom:0}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px}
+</style>
+</head>
+<body>
+<div style="width:1280px;height:800px;box-sizing:border-box;background:#F6F7F9;font-family:Inter,system-ui,sans-serif;color:#142033;display:flex;flex-direction:column;overflow:hidden">
+
+  <!-- App bar -->
+  <div style="background:#0E1A2B;color:#C9D3E0;padding:14px 24px;display:flex;align-items:center;gap:20px">
+    <div style="display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#F5F7FA;font-size:17px"><span style="width:10px;height:10px;border-radius:50%;background:#F2A93B"></span>Agent team</div>
+    <span style="font-size:13px">Chief of Staff orchestrating 7 specialists</span>
+    <div style="flex:1"></div>
+    <span style="font-size:12px;border:1px solid #2A3D57;padding:5px 12px">Illustrative recreation · placeholder data</span>
+  </div>
+
+  <div style="flex:1;display:grid;grid-template-columns:300px minmax(0,1fr) 340px;gap:16px;padding:16px 24px 0;min-height:0">
+
+    <!-- Roster -->
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;margin-bottom:8px"><span class="h">Roster</span><span style="font-size:12px" class="muted">8 roles</span></div>
+      <div class="row"><span><b>Me</b> <span class="muted">· decisions</span></span><span class="pill wait">3 to review</span></div>
+      <div class="row" style="background:#FFF4E0;margin:0 -18px;padding:7px 18px"><span><b>Chief of Staff</b></span><span class="pill run">Routing</span></div>
+      <div class="row"><span>Customer SME</span><span class="pill idle">Idle</span></div>
+      <div class="row"><span>Platform SME</span><span class="pill run">Running</span></div>
+      <div class="row"><span>Competitive Intel</span><span class="pill idle">Done 6:10</span></div>
+      <div class="row"><span>Feature Writer</span><span class="pill run">Running</span></div>
+      <div class="row"><span>Grooming</span><span class="pill idle">Done 7:30</span></div>
+      <div class="row"><span>Program Mgmt</span><span class="pill idle">Done 7:05</span></div>
+      <div class="row"><span>Comms</span><span class="pill wait">Draft ready</span></div>
+    </div>
+
+    <!-- Today's runs and hand-offs -->
+    <div class="card" style="display:flex;flex-direction:column">
+      <div style="display:flex;justify-content:space-between;margin-bottom:12px"><span class="h">Today's runs and hand-offs</span><span style="font-size:12px" class="muted">Scheduled, not prompted</span></div>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:13px">
+        <div style="display:flex;gap:14px"><span class="muted" style="width:40px">6:00</span><div><b>Competitive Intel</b> scanned competitor updates<div class="muted" style="font-size:12px">1 pricing change found · 4 sources cited</div></div></div>
+        <div style="display:flex;gap:14px"><span class="muted" style="width:40px">6:12</span><div><span class="dot" style="background:#F2A93B"></span><b>Hand-off</b> Competitive Intel → Feature Writer<div class="muted" style="font-size:12px">Pricing note attached to the Feature B spec</div></div></div>
+        <div style="display:flex;gap:14px"><span class="muted" style="width:40px">7:05</span><div><b>Program Mgmt</b> refreshed release risks<div class="muted" style="font-size:12px">Release 3: 2 risks, 1 dependency · read-only from delivery tools</div></div></div>
+        <div style="display:flex;gap:14px"><span class="muted" style="width:40px">7:30</span><div><b>Grooming</b> refined 6 backlog items<div class="muted" style="font-size:12px">2 marked unknown: acceptance criteria need a decision</div></div></div>
+        <div style="display:flex;gap:14px"><span class="muted" style="width:40px">7:40</span><div><span class="dot" style="background:#F2A93B"></span><b>Hand-off</b> Program Mgmt → Comms<div class="muted" style="font-size:12px">Weekly stakeholder update drafted from release status</div></div></div>
+        <div style="display:flex;gap:14px"><span class="muted" style="width:40px">8:15</span><div><b>Platform SME</b> checking Feature B fit <span class="pill run" style="margin-left:6px">Running</span><div class="muted" style="font-size:12px">Reading platform docs and decision log</div></div></div>
+        <div style="display:flex;gap:14px"><span class="muted" style="width:40px">8:20</span><div><b>Feature Writer</b> drafting Feature B spec v2 <span class="pill run" style="margin-left:6px">Running</span><div class="muted" style="font-size:12px">Uses the pricing note and Platform SME findings when ready</div></div></div>
+        <div style="display:flex;gap:14px"><span class="muted" style="width:40px">12:00</span><div class="muted"><b style="color:#142033">Customer SME</b> scheduled: prep for the customer advisory call<div style="font-size:12px">Pulls account history and open requests</div></div></div>
+        <div style="display:flex;gap:14px"><span class="muted" style="width:40px">16:30</span><div class="muted"><b style="color:#142033">Chief of Staff</b> scheduled: end-of-day summary<div style="font-size:12px">What moved, what is waiting on you, what is blocked</div></div></div>
+      </div>
+    </div>
+
+    <!-- Waiting on me -->
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;margin-bottom:12px"><span class="h">Waiting on you</span><span style="font-size:12px;color:#8A5300;font-weight:600">3 drafts</span></div>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:13px">
+        <div style="border-left:3px solid #F2A93B;padding-left:10px"><div><b>Feature B spec</b>, v2</div><div class="muted" style="font-size:12px">Feature Writer · 7 sources · 1 open question</div></div>
+        <div style="border-left:3px solid #F2A93B;padding-left:10px"><div><b>Stakeholder update</b></div><div class="muted" style="font-size:12px">Comms · built from release status</div></div>
+        <div style="border-left:3px solid #F2A93B;padding-left:10px"><div><b>2 backlog decisions</b></div><div class="muted" style="font-size:12px">Grooming · marked unknown, not guessed</div></div>
+      </div>
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid #EEF1F4;font-size:13px"><div class="h" style="font-size:12px;letter-spacing:0.08em;color:#8A5300;margin-bottom:8px">APPROVED THIS MORNING</div><div style="display:flex;flex-direction:column;gap:8px"><div>Release 3 risk note <span class="muted" style="font-size:12px">· sent by me</span></div><div>Competitor pricing summary <span class="muted" style="font-size:12px">· filed</span></div></div></div>
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid #EEF1F4;font-size:12px" class="muted">
+        <div class="h" style="font-size:12px;letter-spacing:0.08em;color:#8A5300;margin-bottom:8px">CONTEXT USED TODAY</div>
+        <div style="display:flex;justify-content:space-between;padding:3px 0"><span>Files I own</span><span>4</span></div>
+        <div style="display:flex;justify-content:space-between;padding:3px 0"><span>Memory kept by jobs</span><span>6</span></div>
+        <div style="display:flex;justify-content:space-between;padding:3px 0"><span>Live systems, read-only</span><span>3</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Guardrail strip -->
+  <div style="margin:16px 24px 20px;background:#0E1A2B;color:#C9D3E0;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:13px">
+    <span style="color:#F2A93B;font-weight:600">Guardrails</span>
+    <span>Every answer cites a source or is marked unknown</span>
+    <span>Live systems are read-only</span>
+    <span>Drafts only: nothing sent without approval</span>
+  </div>
+</div>
+</body>
+</html>
