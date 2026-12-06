@@ -101,17 +101,25 @@ export const work = {
         'AI agents, workflows and predictive intelligence <strong>shipping to customers</strong> in <strong>Advantive ONE</strong>, a unified intelligence layer across operational, financial and quality data.',
     },
     {
+      shots: [
+        {
+          name: 'integration-playbook',
+          alt: 'Integration playbook prototype for an acquired company three weeks after close: a banner counting single points of failure found and covered, four columns of checks (people and knowledge, customers and revenue, product and tech, ways of working) each with a status, and the path: inventory everything, cover the risk, align to the framework, modernize.',
+        },
+      ],
+      shotsCaption: 'Generic recreation of the playbook with placeholder data.',
       highlight: { value: '8 → 16', label: 'core brands' },
       tabLabel: 'Acquisitions',
-      title: 'Scaling a portfolio through acquisitions',
+      tag: 'Pepperi · Comsense · Commerce Vision',
+      title: 'Folding three acquisitions into one way of working',
       nutshell:
-        'Made acquired products and teams work as one.',
+        'I was product management lead for three acquisitions. The job: find the single points of failure fast, cover the risk before customers felt it, and bring each team into the Advantive framework.',
       challenge:
-        'Acquired legacy products arrived with fragmented practices, and new product owners needed to get productive fast.',
+        "Each company was less rigorous than the one it joined: knowledge held by one or two people, custom development tied to customer commitments, legacy code with hard architecture constraints, and no shared way to plan or release. Pepperi's teams were in Israel and Ukraine, integrating while the war in Ukraine went on. Commerce Vision's were in Australia, about half a day ahead of me.",
       action:
-        "Product management lead for 3 acquisitions; wrote the company's integration playbook; moved acquired teams to Scrum and products from sustainment to modernization; built a Product Owner Bootcamp.",
+        "I wrote the company's integration playbook and ran it after each close. It inventories everything: systems of record, legacy knowledge, single points of failure, at-risk employees and customers, customer commitments, ARR impact, custom development, dependencies, architecture constraints, migration, SKUs and support. Then it moves the team onto Advantive tools, processes and Scrum, and the products from sustainment to modernization. For Commerce Vision I shifted my working hours to overlap with Australia. A Product Owner Bootcamp got new product owners productive faster.",
       results:
-        '<strong>20% faster</strong> product owner ramp-up. Supported a <strong>$219M</strong> billings-based revenue base.',
+        'All three teams <strong>aligned to the Advantive framework</strong> and processes. <strong>20% faster</strong> product owner ramp-up. Supported a <strong>$219M</strong> billings-based revenue base.',
     },
     {
       shots: [
