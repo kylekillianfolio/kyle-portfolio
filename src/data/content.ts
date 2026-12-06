@@ -108,18 +108,18 @@ export const work = {
         },
       ],
       shotsCaption: 'Generic recreation of the playbook with placeholder data.',
-      highlight: { value: '8 → 16', label: 'core brands' },
+      highlight: { value: '90 days', label: 'from close to all systems live' },
       tabLabel: 'Acquisitions',
       tag: 'Pepperi · Comsense · Commerce Vision',
       title: 'Folding three acquisitions into one way of working',
       nutshell:
-        'I was product management lead for three acquisitions. The job: find the single points of failure fast, cover the risk before customers felt it, and bring each team into the Advantive framework.',
+        'I was product management lead for three acquisitions, each with 90 days from close to all systems live. The job: find the single points of failure fast, cover the risk before customers felt it, and bring each team into the Advantive framework.',
       challenge:
         "Each company was less rigorous than the one it joined: knowledge held by one or two people, custom development tied to customer commitments, legacy code with hard architecture constraints, and no shared way to plan or release. Pepperi's teams were in Israel and Ukraine, integrating while the war in Ukraine went on. Commerce Vision's were in Australia, about half a day ahead of me.",
       action:
         "I wrote the company's integration playbook and ran it after each close. It inventories everything: systems of record, legacy knowledge, single points of failure, at-risk employees and customers, customer commitments, ARR impact, custom development, dependencies, architecture constraints, migration, SKUs and support. Then it moves the team onto Advantive tools, processes and Scrum, and the products from sustainment to modernization. For Commerce Vision I shifted my working hours to overlap with Australia. A Product Owner Bootcamp got new product owners productive faster.",
       results:
-        'All three teams <strong>aligned to the Advantive framework</strong> and processes. <strong>20% faster</strong> product owner ramp-up. Supported a <strong>$219M</strong> billings-based revenue base.',
+        'All three teams <strong>aligned to the Advantive framework</strong> and processes as the portfolio grew from <strong>8 to 16</strong> core brands. <strong>20% faster</strong> product owner ramp-up. Supported a <strong>$219M</strong> billings-based revenue base.',
     },
     {
       shots: [
