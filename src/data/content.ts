@@ -136,7 +136,7 @@ export const work = {
       highlight: { value: 'Zero', label: 'readable student data stored' },
       tabLabel: 'Hall pass',
       title: 'A privacy-first hall pass for schools',
-      tag: 'Co-founded with my wife · Pre-launch',
+      tag: 'Founded by my wife · Built by me · Pre-launch',
       nutshell:
         'Her idea, from 12 years in the classroom; my build. Together we took it from concept to a deployed web app so students can leave class without interrupting it.',
       solvedLabel: 'How we solved it',
@@ -262,5 +262,5 @@ export const contact = {
   body: "Want to talk agent teams, AI product, or how this site was built? I'm always up for comparing notes.",
   footer: 'This site was designed and built with Claude Code.',
   footerAside:
-    "Honestly, I'm not sure which Claude license I use more. My agent team, and the Command Center before it, run on my work one; this site and my hall pass app were built on my personal one.",
+    "Honestly, I'm not sure which Claude license I use more. My agent team, and the Command Center before it, run on my work one. I built this site, and the hall pass app for my wife's company, on my personal one.",
 };
