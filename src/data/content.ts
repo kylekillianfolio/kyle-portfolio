@@ -108,12 +108,12 @@ export const work = {
         },
       ],
       shotsCaption: 'Generic recreation of the playbook with placeholder data.',
-      highlight: { value: '90 days', label: 'from close to all systems live' },
+      highlight: { value: '90 days', label: 'target from close to all systems live' },
       tabLabel: 'Acquisitions',
       tag: 'Pepperi · Comsense · Commerce Vision',
       title: 'Folding three acquisitions into one way of working',
       nutshell:
-        'I was product management lead for three acquisitions, each with 90 days from close to all systems live. The job: find the single points of failure fast, cover the risk before customers felt it, and bring each team into the Advantive framework.',
+        'I was product management lead for three acquisitions, each with a 90-day target from close to all systems live. The job: find the single points of failure fast, cover the risk before customers felt it, and bring each team into the Advantive framework.',
       challenge:
         "Each company was less rigorous than the one it joined: knowledge held by one or two people, custom development tied to customer commitments, legacy code with hard architecture constraints, and no shared way to plan or release. Pepperi's teams were in Israel and Ukraine, integrating while the war in Ukraine went on. Commerce Vision's were in Australia, about half a day ahead of me.",
       action:
