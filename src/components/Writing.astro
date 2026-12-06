@@ -1,0 +1,107 @@
+---
+import { writing } from '../data/content';
+---
+
+<section id="writing" class="section light writing" aria-labelledby="writing-heading">
+  <div class="container">
+    <p class="eyebrow">{writing.eyebrow}</p>
+    <h2 id="writing-heading" class="section-heading">{writing.heading}</h2>
+
+    <ul class="posts">
+      {
+        writing.posts.map((p) => (
+          <li>
+            <a class="post" href={p.href} rel="noopener">
+              <span class="source">LinkedIn post</span>
+              <span class="title">{p.title}</span>
+              <span class="blurb">{p.blurb}</span>
+              <span class="read" aria-hidden="true">Read →</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <a class="more" href={writing.more.href} rel="noopener">{writing.more.label} <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<style>
+  .writing {
+    padding-top: 0;
+  }
+
+  .posts {
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .post {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 1.5rem;
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    color: var(--ink);
+    text-decoration: none;
+    transition: border-color 0.15s ease;
+  }
+
+  .post:hover {
+    border-color: var(--accent-text);
+  }
+
+  .source {
+    font-family: var(--font-heading);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-text);
+  }
+
+  .title {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 1.1875rem;
+    line-height: 1.25;
+  }
+
+  .blurb {
+    color: var(--muted);
+    flex: 1;
+  }
+
+  .read {
+    font-weight: 600;
+    color: var(--accent-text);
+  }
+
+  .post:hover .title {
+    text-decoration: underline;
+  }
+
+  .more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    margin-top: 1rem;
+    font-weight: 600;
+    color: var(--accent-text);
+  }
+
+  @media (max-width: 860px) {
+    .posts {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

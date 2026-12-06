@@ -58,11 +58,15 @@ export const work = {
     {
       shots: [
         {
+          name: 'agent-team',
+          alt: "Version 2, the agent team's daily view: a roster of 8 roles with their status, today's scheduled runs and hand-offs between agents, and drafts waiting for my review, with guardrails along the bottom.",
+        },
+        {
           name: 'command-center',
           alt: 'Version 1, the Command Center prototype: panels for today, blockers, release health, competitive intelligence and a living roadmap, with a strip showing what scheduled tasks did this morning.',
         },
       ],
-      shotsCaption: "Version 1, the award-winning Command Center I retired. Generic recreation with placeholder data; the real one ran on company systems I can't show.",
+      shotsCaption: "The agent team's daily view (version 2), then the award-winning Command Center it replaced (version 1). Generic recreations with placeholder data; the real ones run on company systems I can't show.",
       highlight: { value: '12–15 hrs', label: 'saved per week by the agent team' },
       tabLabel: 'My AI workflow',
       title: 'From a Command Center to an 8-agent team',
@@ -77,30 +81,45 @@ export const work = {
         '<strong>2x throughput</strong> on specs and decisions.',
     },
     {
+      shots: [
+        {
+          name: 'quality-ai',
+          alt: 'Quality AI prototype: a control chart for fill weight where every point is still in control but seven are trending up, an AI insight forecasting the line will cross its upper limit in about two hours with a likely cause, and a suggested action a person must confirm or dismiss.',
+        },
+      ],
+      shotsCaption: "Generic recreation of the workflow with placeholder data, not the product's interface.",
       highlight: { value: 'Shipped', label: 'AI agents in Advantive ONE, launched April 2026' },
       tabLabel: 'Quality AI',
       title: 'AI for manufacturing quality',
       nutshell:
-        'Bringing AI insights, agents and predictive intelligence to the InfinityQS and PQ Systems quality (SPC) products.',
+        'AI that spots a drifting process before it makes bad product, explains the likely cause, and leaves the decision with the quality engineer.',
       challenge:
-        'Quality data spread across product families had to become useful, connected AI capabilities for specialty manufacturers.',
+        "Quality teams watch control charts across many lines and plants. By the time a chart alarms, product may already be off target, and manufacturers won't hand quality decisions to a black box.",
       action:
-        'Own delivery of AI data insights, workspaces, agents, workflows and predictive intelligence through the Advantive ONE intelligence platform.',
+        'I own delivery of AI for the InfinityQS and PQ Systems quality (SPC) products through the Advantive ONE intelligence platform: data insights, workspaces, agents, workflows and predictive intelligence. The rule: AI works alongside SPC, not instead of it. It surfaces the risk and the likely cause, and a person confirms the action.',
       results:
-        'AI agents, workflows and predictive intelligence <strong>shipping to customers</strong> as part of <strong>Advantive ONE</strong>, a unified intelligence layer across operational, financial and quality data.',
+        'AI agents, workflows and predictive intelligence <strong>shipping to customers</strong> in <strong>Advantive ONE</strong>, a unified intelligence layer across operational, financial and quality data.',
     },
     {
-      highlight: { value: '8 → 16', label: 'core brands' },
+      shots: [
+        {
+          name: 'integration-playbook',
+          alt: 'Integration playbook prototype for an acquired company three weeks after close: a banner counting single points of failure found and covered, four columns of checks (people and knowledge, customers and revenue, product and tech, ways of working) each with a status, and the path: inventory everything, cover the risk, align to the framework, modernize.',
+        },
+      ],
+      shotsCaption: 'Generic recreation of the playbook with placeholder data.',
+      highlight: { value: '90 days', label: 'target from close to all systems live' },
       tabLabel: 'Acquisitions',
-      title: 'Scaling a portfolio through acquisitions',
+      tag: 'Pepperi · Comsense · Commerce Vision',
+      title: 'Folding three acquisitions into one way of working',
       nutshell:
-        'Made acquired products and teams work as one.',
+        'I was product management lead for three acquisitions, each with a 90-day target from close to all systems live. The job: find the single points of failure fast, cover the risk before customers felt it, and bring each team into the Advantive framework.',
       challenge:
-        'Acquired legacy products arrived with fragmented practices, and new product owners needed to get productive fast.',
+        "Each company was less rigorous than the one it joined: knowledge held by one or two people, custom development tied to customer commitments, legacy code with hard architecture constraints, and no shared way to plan or release. Pepperi's teams were in Israel and Ukraine, integrating while the war in Ukraine went on. Commerce Vision's were in Australia, about half a day ahead of me.",
       action:
-        "Product management lead for 3 acquisitions; wrote the company's integration playbook; moved acquired teams to Scrum and products from sustainment to modernization; built a Product Owner Bootcamp.",
+        "I wrote the company's integration playbook and ran it after each close. It inventories everything: systems of record, legacy knowledge, single points of failure, at-risk employees and customers, customer commitments, ARR impact, custom development, dependencies, architecture constraints, migration, SKUs and support. Then it moves the team onto Advantive tools, processes and Scrum, and the products from sustainment to modernization. For Commerce Vision I shifted my working hours to overlap with Australia. A Product Owner Bootcamp got new product owners productive faster.",
       results:
-        '<strong>20% faster</strong> product owner ramp-up. Supported a <strong>$219M</strong> billings-based revenue base.',
+        'All three teams <strong>aligned to the Advantive framework</strong> and processes as the portfolio grew from <strong>8 to 16</strong> core brands. <strong>20% faster</strong> product owner ramp-up. Supported a <strong>$219M</strong> billings-based revenue base.',
     },
     {
       shots: [
@@ -163,6 +182,29 @@ export const aiBuilds = {
     {
       title: 'Scheduled, not prompted',
       body: 'Skills and scheduled tasks keep the system current without someone having to ask.',
+    },
+  ],
+};
+
+export const writing = {
+  eyebrow: 'Writing',
+  heading: 'Notes from building with agents',
+  more: { label: 'More on LinkedIn', href: 'https://www.linkedin.com/in/kylekillianmba/recent-activity/all/' },
+  posts: [
+    {
+      title: 'Two months from current to obsolete',
+      blurb: 'My award-winning Command Center, why I retired it, and what carried over to the agent team.',
+      href: 'https://www.linkedin.com/posts/kylekillianmba_from-dashboard-to-agent-team-ugcPost-7522294084250734592-vcwg/',
+    },
+    {
+      title: 'An agent is only as available as its first dependency',
+      blurb: 'What a cloud outage taught me about the single point of failure in agent workflows.',
+      href: 'https://www.linkedin.com/posts/kylekillianmba_m365-aiagents-productmanagement-share-7527055074297126912-Ts-w/',
+    },
+    {
+      title: 'Why I built a Product Command Center',
+      blurb: 'Too many tabs, too much context switching, and the first version of working with AI every day.',
+      href: 'https://www.linkedin.com/posts/kylekillianmba_honored-to-receive-advantives-ai-impact-share-7496267203978276864-CBOu/',
     },
   ],
 };
