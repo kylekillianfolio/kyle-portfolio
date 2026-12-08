@@ -23,7 +23,7 @@ export const hero = {
   eyebrow: 'Senior Product Owner · Agentic AI · B2B SaaS',
   headline: 'Building AI into manufacturing software, and into how product teams work.',
   // Trimmed for scanning: the impact strip right below carries the ARR, team and acquisition numbers.
-  bio: "I lead AI product at Advantive, with 8+ years across B2B SaaS, digital commerce and fintech. My AI Command Center earned Advantive's August 2026 AI Impact Award. Two months later I replaced it with an 8-agent Claude team.",
+  bio: "I'm a Senior Product Owner at Advantive, with 8+ years across B2B SaaS, digital commerce and fintech. My AI Command Center earned Advantive's August 2026 AI Impact Award. Two months later I replaced it with an 8-agent Claude team.",
   status: 'Based in St. Augustine, FL',
 };
 
