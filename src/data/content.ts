@@ -30,7 +30,7 @@ export const hero = {
 export const impact = [
   { value: '$150M+', label: 'ARR led across 5 product families' },
   { value: '~42', label: 'engineers across NA, APAC & EMEA' },
-  { value: '8 → 16', label: 'core brands, 3 acquisitions integrated' },
+  { value: '6,500+', label: 'customers in 88 countries, 3 acquisitions integrated' },
   { value: '12–15 hrs', label: 'saved per week by my agent team' },
   { value: '2x', label: 'throughput on specs and decisions' },
 ];
