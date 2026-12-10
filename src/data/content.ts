@@ -28,7 +28,7 @@ export const hero = {
 };
 
 export const impact = [
-  { value: '~$181M', label: 'ARR led across 5 product families' },
+  { value: '$150M+', label: 'ARR led across 5 product families' },
   { value: '~42', label: 'engineers across NA, APAC & EMEA' },
   { value: '8 → 16', label: 'core brands, 3 acquisitions integrated' },
   { value: '12–15 hrs', label: 'saved per week by my agent team' },
@@ -119,7 +119,7 @@ export const work = {
       action:
         "I wrote the company's integration playbook and ran it after each close. It inventories everything: systems of record, legacy knowledge, single points of failure, at-risk employees and customers, customer commitments, ARR impact, custom development, dependencies, architecture constraints, migration, SKUs and support. Then it moves the team onto Advantive tools, processes and Scrum, and the products from sustainment to modernization. For Commerce Vision I shifted my working hours to overlap with Australia. A Product Owner Bootcamp got new product owners productive faster.",
       results:
-        'All three teams <strong>aligned to the Advantive framework</strong> and processes as the portfolio grew from <strong>8 to 16</strong> core brands. <strong>20% faster</strong> product owner ramp-up. Supported a <strong>$219M</strong> billings-based revenue base.',
+        'All three teams <strong>aligned to the Advantive framework</strong> and processes as the acquisition-led portfolio grew to serve <strong>6,500+</strong> customers in 88 countries. <strong>20% faster</strong> product owner ramp-up. Supported a <strong>$200M+</strong> revenue base.',
     },
     {
       shots: [
