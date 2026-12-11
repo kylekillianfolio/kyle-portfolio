@@ -45,14 +45,14 @@ import { hero, site } from '../data/content';
     padding-block: clamp(4rem, 10vw, 7.5rem) clamp(3.5rem, 8vw, 6rem);
   }
 
-  /* Faded usage-pattern tiles (same as the LinkedIn banner), fading out behind the copy */
+  /* Faded usage-pattern tiles (same as the LinkedIn banner); stronger fade behind the text column */
   .hero::before {
     content: '';
     position: absolute;
     inset: 0;
     z-index: -1;
     background:
-      linear-gradient(90deg, var(--ground) 0%, rgb(14 26 43 / 0.55) 35%, rgb(14 26 43 / 0) 75%),
+      linear-gradient(90deg, var(--ground) 0%, rgb(14 26 43 / 0.85) 30%, rgb(14 26 43 / 0.6) 52%, rgb(14 26 43 / 0) 78%),
       url('/patterns/usage.svg') right center / cover no-repeat;
   }
 
