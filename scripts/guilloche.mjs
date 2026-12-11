@@ -43,28 +43,6 @@ function rosette({ size, rings, stroke, width = 0.6 }) {
 <defs>${defs.join('')}</defs>${uses.join('')}</svg>`;
 }
 
-// A banknote band: one compound wave, repeated with phase offsets and mirrored,
-// so the lines braid across the strip. Designed to tile horizontally.
-function band({ width, height, period, copies, stroke, strokeWidth = 0.6 }) {
-  const mid = height / 2;
-  const a = height * 0.34;
-  const pts = [];
-  // Draw two extra periods on each side so offsets never show an end.
-  for (let x = -2 * period; x <= width + 2 * period; x += 2) {
-    const t = (x / period) * Math.PI * 2;
-    pts.push([x, mid + a * Math.sin(t) * 0.75 + a * 0.25 * Math.sin(3 * t)]);
-  }
-  const d = 'M' + pts.map(([x, y]) => `${r1(x)} ${r1(y)}`).join('L');
-  const uses = [];
-  for (let j = 0; j < copies; j++) {
-    const dx = r1((j / copies) * period);
-    uses.push(`<use href="#w" transform="translate(${dx} 0)"/>`);
-    uses.push(`<use href="#w" transform="translate(${dx} ${height}) scale(1 -1)"/>`);
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" fill="none" stroke="${stroke}" stroke-width="${strokeWidth}" aria-hidden="true">
-<defs><path id="w" d="${d}"/></defs>${uses.join('')}</svg>`;
-}
-
 const AMBER = '#F2A93B';
 
 // The seal shows at ~150px, a fifth of its 800-unit drawing. Fine engraving lines
@@ -78,10 +56,8 @@ const sealRings = [
 
 // Only the patterns the site uses:
 //   rosette.svg  the award seal on the hero portrait (small <img>)
-//   band.svg     banknote band framing the impact strip (CSS background)
 const files = {
   [publicDir + 'rosette.svg']: rosette({ size: 800, rings: sealRings, stroke: AMBER, width: 5.5 }),
-  [publicDir + 'band.svg']: band({ width: 480, height: 72, period: 96, copies: 8, stroke: AMBER, strokeWidth: 1.2 }),
 };
 
 for (const [path, svg] of Object.entries(files)) {

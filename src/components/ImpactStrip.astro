@@ -20,28 +20,20 @@ import { impact } from '../data/content';
     position: relative;
     background: var(--band);
     color: var(--on-dark-body);
-    padding-block: calc(2.5rem + 30px);
+    padding-block: 3.5rem;
   }
 
-  /* Guilloché bands frame the strip top and bottom, like a banknote border */
-  .impact::before,
-  .impact::after {
+  /* Thin amber line separating the strip from the hero */
+  .impact::before {
     content: '';
     position: absolute;
+    top: 0;
     left: 0;
     right: 0;
-    height: 30px;
-    background: url('/patterns/band.svg') left center / auto 100% repeat-x;
-    opacity: 0.4;
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.6;
     pointer-events: none;
-  }
-
-  .impact::before {
-    top: 0;
-  }
-
-  .impact::after {
-    bottom: 0;
   }
 
   .impact-list {
