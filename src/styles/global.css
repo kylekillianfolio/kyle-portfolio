@@ -159,8 +159,10 @@ strong {
   background: #f6bd66;
 }
 
+/* Solid navy fill and a light outline, so it reads as a button over the hero tiles */
 .btn-ghost {
-  border-color: var(--line-dark);
+  background: var(--ground);
+  border-color: rgb(201 211 224 / 0.5);
   color: var(--on-dark-heading);
 }
 
