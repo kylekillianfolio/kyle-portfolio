@@ -28,11 +28,10 @@ import { hero, site } from '../data/content';
         fetchpriority="high"
         decoding="async"
       />
-      <!-- Award seal: the guilloché rosette around real, readable text -->
-      <p class="seal">
-        <img class="seal-art" src="/patterns/rosette.svg" width="156" height="156" alt="" fetchpriority="low" decoding="async" />
-        <span class="seal-year">Aug 2026</span>
-        <span class="seal-label">AI Impact Award</span>
+      <!-- Award caption: a slim bar under the photo -->
+      <p class="award">
+        <span class="award-label">AI Impact Award</span>
+        <span class="award-year">Aug 2026</span>
       </p>
     </div>
   </div>
@@ -78,66 +77,30 @@ import { hero, site } from '../data/content';
     box-shadow: 0 0 0 6px var(--band);
   }
 
-  .seal {
-    position: absolute;
-    left: -40px;
-    bottom: -40px;
-    width: 156px;
-    height: 156px;
+  .award {
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: var(--ground);
-    text-align: center;
-  }
-
-  .seal-art {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 0;
-  }
-
-  /* Center disk that holds the text, above the line-work */
-  .seal::before {
-    content: '';
-    position: absolute;
-    z-index: 1;
-    width: 82px;
-    height: 82px;
-    border-radius: 50%;
-    background: var(--ground);
-    border: 1px solid var(--accent);
-  }
-
-  .seal-year,
-  .seal-label {
-    position: relative;
-    z-index: 2;
-  }
-
-  .seal-year {
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-top: 6px;
+    padding: 0.75rem 1rem;
+    background: var(--band);
+    border-top: 2px solid var(--accent);
     font-family: var(--font-heading);
+    font-size: 0.75rem;
     font-weight: 700;
-    font-size: 0.875rem;
-    letter-spacing: 0.04em;
-    line-height: 1;
+    letter-spacing: 0.08em;
+    line-height: 1.2;
     text-transform: uppercase;
-    color: var(--accent);
   }
 
-  .seal-label {
-    max-width: 4.5rem;
-    margin-top: 0.2rem;
-    font-size: 0.5625rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    line-height: 1.25;
-    text-transform: uppercase;
+  .award-label {
     color: var(--on-dark-heading);
+  }
+
+  .award-year {
+    color: var(--accent);
+    white-space: nowrap;
   }
 
   @media (max-width: 860px) {
@@ -152,7 +115,7 @@ import { hero, site } from '../data/content';
       gap: 0;
     }
 
-    /* On phones the photo and seal sit side by side, above the eyebrow */
+    /* On phones the photo and award sit side by side, above the eyebrow */
     .portrait-wrap {
       order: -1;
       display: flex;
@@ -167,21 +130,14 @@ import { hero, site } from '../data/content';
       box-shadow: 0 0 0 4px var(--band);
     }
 
-    .seal {
-      position: relative;
-      left: auto;
-      bottom: auto;
-      width: 128px;
-      height: 128px;
-    }
-
-    .seal::before {
-      width: 76px;
-      height: 76px;
-    }
-
-    .seal-year {
-      font-size: 0.75rem;
+    /* Beside the small photo, the caption stacks with an amber edge on the left */
+    .award {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.25rem;
+      margin-top: 0;
+      border-top: 0;
+      border-left: 2px solid var(--accent);
     }
   }
 
