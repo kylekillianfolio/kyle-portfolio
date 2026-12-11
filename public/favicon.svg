@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#0E1A2B"/><circle cx="32" cy="32" r="13" fill="#F2A93B"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#0E1A2B"/>
+  <g opacity="0.55"><rect x="1" y="1" width="14" height="14" fill="#F2A93B"/><rect x="17" y="1" width="14" height="14" fill="#B07F2A"/><rect x="33" y="1" width="14" height="14" fill="#B07F2A"/><rect x="49" y="1" width="14" height="14" fill="#B07F2A"/><rect x="1" y="17" width="14" height="14" fill="#E09A35"/><rect x="17" y="17" width="14" height="14" fill="#B07F2A"/><rect x="33" y="17" width="14" height="14" fill="#7A5A22"/><rect x="49" y="17" width="14" height="14" fill="#E09A35"/><rect x="1" y="33" width="14" height="14" fill="#F2A93B"/><rect x="17" y="33" width="14" height="14" fill="#7A5A22"/><rect x="33" y="33" width="14" height="14" fill="#7A5A22"/><rect x="49" y="33" width="14" height="14" fill="#7A5A22"/><rect x="1" y="49" width="14" height="14" fill="#E09A35"/><rect x="17" y="49" width="14" height="14" fill="#B07F2A"/><rect x="33" y="49" width="14" height="14" fill="#B07F2A"/><rect x="49" y="49" width="14" height="14" fill="#F2A93B"/></g>
+  <circle cx="32" cy="32" r="14" fill="#F2A93B" stroke="#0E1A2B" stroke-width="4"/>
+</svg>
