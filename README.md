@@ -43,7 +43,7 @@ npm install
 npm run dev        # http://localhost:4321
 npm run build      # production build to dist/
 npm run preview    # serve the production build
-npm run og         # regenerate og-image.png and the PNG favicons
+npm run og         # regenerate og-image-v2.png and the PNG favicons
 npm run prototypes # re-render the prototype screenshots (needs Chrome)
 ```
 

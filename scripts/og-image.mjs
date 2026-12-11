@@ -1,4 +1,4 @@
-// Generates the Open Graph share image and PNG favicons into /public.
+// Generates the Open Graph share image (versioned name: bump it when the image changes so LinkedIn refetches) and PNG favicons into /public.
 // Run with: npm run og
 import sharp from 'sharp';
 import { writeFile } from 'node:fs/promises';
@@ -82,8 +82,8 @@ const touch = `
 </svg>`;
 
 await writeFile(out('favicon.svg'), icon.trim() + '\n');
-await sharp(Buffer.from(og)).png().toFile(out('og-image.png'));
+await sharp(Buffer.from(og)).png().toFile(out('og-image-v2.png'));
 await sharp(Buffer.from(icon)).resize(32, 32).png().toFile(out('favicon-32.png'));
 await sharp(Buffer.from(touch)).resize(180, 180).png().toFile(out('apple-touch-icon.png'));
 
-console.log('Wrote favicon.svg, og-image.png, favicon-32.png, apple-touch-icon.png');
+console.log('Wrote favicon.svg, og-image-v2.png, favicon-32.png, apple-touch-icon.png');
