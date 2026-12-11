@@ -40,7 +40,21 @@ import { hero, site } from '../data/content';
 
 <style>
   .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
     padding-block: clamp(4rem, 10vw, 7.5rem) clamp(3.5rem, 8vw, 6rem);
+  }
+
+  /* Faded usage-pattern tiles (same as the LinkedIn banner), fading out behind the copy */
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(90deg, var(--ground) 0%, rgb(14 26 43 / 0.55) 35%, rgb(14 26 43 / 0) 75%),
+      url('/patterns/usage.svg') right center / cover no-repeat;
   }
 
   .hero-grid {
@@ -127,6 +141,12 @@ import { hero, site } from '../data/content';
   }
 
   @media (max-width: 860px) {
+    .hero::before {
+      background:
+        linear-gradient(180deg, rgb(14 26 43 / 0.35) 0%, rgb(14 26 43 / 0.85) 45%, var(--ground) 100%),
+        url('/patterns/usage.svg') center top / 900px auto repeat-y;
+    }
+
     .hero-grid {
       grid-template-columns: 1fr;
       gap: 0;

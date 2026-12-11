@@ -82,8 +82,11 @@ const touch = `
 </svg>`;
 
 await writeFile(out('favicon.svg'), icon.trim() + '\n');
+// Hero background: two offset weeks of the same tiles (24 hours x 14 rows).
+await writeFile(out('patterns/usage.svg'),
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" aria-hidden="true">${tiles(1200, 700, 47, 3, 2, 0, 0.38)}</svg>\n`);
 await sharp(Buffer.from(og)).png().toFile(out('og-image-v2.png'));
 await sharp(Buffer.from(icon)).resize(32, 32).png().toFile(out('favicon-32.png'));
 await sharp(Buffer.from(touch)).resize(180, 180).png().toFile(out('apple-touch-icon.png'));
 
-console.log('Wrote favicon.svg, og-image-v2.png, favicon-32.png, apple-touch-icon.png');
+console.log('Wrote favicon.svg, patterns/usage.svg, og-image-v2.png, favicon-32.png, apple-touch-icon.png');
